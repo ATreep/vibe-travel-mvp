@@ -1,0 +1,1 @@
+import{z as e}from"./index-D6HKQPwk.js";const r={getExperienceTypes(){return e.get("/categories/experience-types")},getVisualStyles(){return e.get("/categories/visual-styles")},getNicheLevels(){return e.get("/categories/niche-levels")}};export{r as c};

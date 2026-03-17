@@ -1,0 +1,1 @@
+import{z as t}from"./index-D6HKQPwk.js";const o={getList(e={}){return t.get("/favorites",{params:e})},add(e){return t.post("/favorites",{experienceId:e})},remove(e){return t.delete(`/favorites/${e}`)}};export{o as f};
